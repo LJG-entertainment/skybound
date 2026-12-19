@@ -4,6 +4,7 @@
 Welcome to Skybound!
 
 Skybound is an independent Windows game developed by me.
+download Node.js and open "CREA_EXE" to add the exe file.
 
 ## Download
 
